@@ -18,5 +18,6 @@
 | 06 | [Binary Trees](WEEK_06%20-%20Binary%20Trees.md) |
 | 07 | [Hashmap and Hashset](WEEK_07%20-%20Hashmap%20and%20Hashset.md) |
 | 08 | [Dynamic Programming](WEEK_08%20-%20Dynamic%20Programming.md) |
+| 09 | [Heap](WEEK_09%20-%20Heap.md) |
 
 ---

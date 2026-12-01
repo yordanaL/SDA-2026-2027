@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="490" viewBox="0 0 720 490" role="img" aria-label="Max heap с непълно последно ниво, представен чрез масив — статична схема">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="719" height="489" rx="14" fill="#F8F9FA" stroke="#E4E7EB"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1F2933">Max heap чрез масив — [12, 8, 9, 4, 7, 5]</text>
+
+  <!-- ръбове (слотовете са фиксирани) -->
+  <g stroke="#1F2933" stroke-width="2">
+    <line x1="360" y1="95" x2="250" y2="185"/>
+    <line x1="360" y1="95" x2="470" y2="185"/>
+    <line x1="250" y1="185" x2="195" y2="275"/>
+    <line x1="250" y1="185" x2="305" y2="275"/>
+    <line x1="470" y1="185" x2="415" y2="275"/>
+    <line x1="470" y1="185" x2="525" y2="275" stroke="#9AA5B1" stroke-dasharray="5 5"/>
+  </g>
+
+  <!-- възли: родителите са наситено сини, листата (последните n/2) са по-светли -->
+  <g>
+    <circle cx="360" cy="95" r="22" fill="#4C8BF5"/>
+    <text x="360" y="102" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">12</text>
+    <text x="360" y="129" text-anchor="middle" font-size="11" fill="#9AA5B1">[0]</text>
+
+    <circle cx="250" cy="185" r="22" fill="#4C8BF5"/>
+    <text x="250" y="192" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">8</text>
+    <text x="250" y="219" text-anchor="middle" font-size="11" fill="#9AA5B1">[1]</text>
+
+    <circle cx="470" cy="185" r="22" fill="#4C8BF5"/>
+    <text x="470" y="192" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">9</text>
+    <text x="470" y="219" text-anchor="middle" font-size="11" fill="#9AA5B1">[2]</text>
+
+    <circle cx="195" cy="275" r="22" fill="#9BB7F7"/>
+    <text x="195" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="195" y="309" text-anchor="middle" font-size="11" fill="#9AA5B1">[3]</text>
+
+    <circle cx="305" cy="275" r="22" fill="#9BB7F7"/>
+    <text x="305" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">7</text>
+    <text x="305" y="309" text-anchor="middle" font-size="11" fill="#9AA5B1">[4]</text>
+
+    <circle cx="415" cy="275" r="22" fill="#9BB7F7"/>
+    <text x="415" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="415" y="309" text-anchor="middle" font-size="11" fill="#9AA5B1">[5]</text>
+
+    <!-- празен слот: последното ниво не е пълно -->
+    <circle cx="525" cy="275" r="22" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="525" y="281" text-anchor="middle" font-size="14" fill="#9AA5B1">–</text>
+    <text x="525" y="309" text-anchor="middle" font-size="11" fill="#9AA5B1">[6]</text>
+  </g>
+
+  <text x="360" y="346" text-anchor="middle" font-size="13" font-weight="700" fill="#6B7280">ниво по ниво → масив</text>
+
+  <!-- индекси -->
+  <g font-size="11" fill="#9AA5B1" text-anchor="middle">
+    <text x="210" y="368">0</text>
+    <text x="270" y="368">1</text>
+    <text x="330" y="368">2</text>
+    <text x="390" y="368">3</text>
+    <text x="450" y="368">4</text>
+    <text x="510" y="368">5</text>
+  </g>
+
+  <!-- клетки: родители наситено сини, листата по-светли -->
+  <g>
+    <rect x="184" y="376" width="52" height="46" rx="7" fill="#4C8BF5"/>
+    <text x="210" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">12</text>
+    <rect x="244" y="376" width="52" height="46" rx="7" fill="#4C8BF5"/>
+    <text x="270" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">8</text>
+    <rect x="304" y="376" width="52" height="46" rx="7" fill="#4C8BF5"/>
+    <text x="330" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">9</text>
+    <rect x="364" y="376" width="52" height="46" rx="7" fill="#9BB7F7"/>
+    <text x="390" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">4</text>
+    <rect x="424" y="376" width="52" height="46" rx="7" fill="#9BB7F7"/>
+    <text x="450" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">7</text>
+    <rect x="484" y="376" width="52" height="46" rx="7" fill="#9BB7F7"/>
+    <text x="510" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">5</text>
+  </g>
+
+  <text x="360" y="452" text-anchor="middle" font-size="13" fill="#1F2933">дете на i → 2·i + 1 и 2·i + 2   ·   родител на i → (i − 1) / 2   ·   коренът е на индекс 0</text>
+  <text x="360" y="474" text-anchor="middle" font-size="12" fill="#6B7280">последните n/2 = 3 елемента (индекси 3…5, светлосините) са листа · нивото не е пълно — слот [6] е празен</text>
+</svg>

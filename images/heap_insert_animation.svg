@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="510" viewBox="0 0 720 510" role="img" aria-label="Добавяне на елемент в max heap чрез siftUp — анимация">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .a { animation-duration: 16s; animation-iteration-count: infinite; animation-timing-function: step-end; }
+    .mv { animation-duration: 16s; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+    .ring { opacity: 0; fill: none; stroke: #F03E3E; stroke-width: 4; }
+    .k15 { animation-name: rh15; } .k9 { animation-name: rh9; } .k12 { animation-name: rh12; }
+    .kg { animation-name: rhg; stroke: #12B886; }
+    @keyframes rh15 { 0% { opacity: 0; } 7% { opacity: 1; } 16% { opacity: 0; } 18% { opacity: 1; } 34% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes rh9 { 0% { opacity: 0; } 7% { opacity: 1; } 16% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes rh12 { 0% { opacity: 0; } 18% { opacity: 1; } 34% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes rhg { 0% { opacity: 0; } 36% { opacity: 1; } 100% { opacity: 1; } }
+    .m15 { animation-name: m15; } .m9 { animation-name: m9; } .m12 { animation-name: m12; }
+    .m15a { animation-name: m15a; } .m9a { animation-name: m9a; } .m12a { animation-name: m12a; }
+    @keyframes m15 { 0%, 16% { transform: translate(0px, 0px); } 18%, 34% { transform: translate(-55px, -95px); } 36%, 100% { transform: translate(-165px, -190px); } }
+    @keyframes m9 { 0%, 16% { transform: translate(0px, 0px); } 18%, 100% { transform: translate(55px, 95px); } }
+    @keyframes m12 { 0%, 34% { transform: translate(0px, 0px); } 36%, 100% { transform: translate(110px, 95px); } }
+    @keyframes m15a { 0%, 16% { transform: translate(0px, 0px); } 18%, 34% { transform: translate(-240px, 0px); } 36%, 100% { transform: translate(-360px, 0px); } }
+    @keyframes m9a { 0%, 16% { transform: translate(0px, 0px); } 18%, 100% { transform: translate(240px, 0px); } }
+    @keyframes m12a { 0%, 34% { transform: translate(0px, 0px); } 36%, 100% { transform: translate(120px, 0px); } }
+  </style>
+  <rect x="0.5" y="0.5" width="719" height="509" rx="14" fill="#F8F9FA" stroke="#E4E7EB"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1F2933">Добавяне (insert) в max heap — siftUp: insert(15)</text>
+
+  <!-- ръбове: слотовете са фиксирани, движат се само стойностите -->
+  <g stroke="#1F2933" stroke-width="2">
+    <line x1="360" y1="100" x2="250" y2="195"/>
+    <line x1="360" y1="100" x2="470" y2="195"/>
+    <line x1="250" y1="195" x2="195" y2="290"/>
+    <line x1="250" y1="195" x2="305" y2="290"/>
+    <line x1="470" y1="195" x2="415" y2="290"/>
+    <line x1="470" y1="195" x2="525" y2="290"/>
+  </g>
+
+  <!-- етикети на слотовете (неподвижни) -->
+  <g font-size="11" fill="#9AA5B1" text-anchor="middle">
+    <text x="360" y="134">[1]</text>
+    <text x="250" y="229">[2]</text>
+    <text x="470" y="229">[3]</text>
+    <text x="195" y="324">[4]</text>
+    <text x="305" y="324">[5]</text>
+    <text x="415" y="324">[6]</text>
+    <text x="525" y="324">[7]</text>
+  </g>
+
+  <!-- неподвижни възли -->
+  <g>
+    <circle cx="250" cy="195" r="22" fill="#4C8BF5"/>
+    <text x="250" y="202" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">8</text>
+    <circle cx="195" cy="290" r="22" fill="#9BB7F7"/>
+    <text x="195" y="297" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">4</text>
+    <circle cx="305" cy="290" r="22" fill="#9BB7F7"/>
+    <text x="305" y="297" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">7</text>
+    <circle cx="415" cy="290" r="22" fill="#9BB7F7"/>
+    <text x="415" y="297" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">5</text>
+  </g>
+
+  <!-- новият елемент: добавя се на края (слот 7) и изплува нагоре -->
+  <g class="mv m15">
+    <circle cx="525" cy="290" r="22" fill="#12B886"/>
+    <text x="525" y="297" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">15</text>
+    <circle class="a ring k15" cx="525" cy="290" r="28"/>
+    <circle class="a ring kg" cx="525" cy="290" r="28"/>
+  </g>
+  <g class="mv m9">
+    <circle cx="470" cy="195" r="22" fill="#4C8BF5"/>
+    <text x="470" y="202" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">9</text>
+    <circle class="a ring k9" cx="470" cy="195" r="28"/>
+  </g>
+  <g class="mv m12">
+    <circle cx="360" cy="100" r="22" fill="#4C8BF5"/>
+    <text x="360" y="107" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">12</text>
+    <circle class="a ring k12" cx="360" cy="100" r="28"/>
+  </g>
+
+  <!-- масив -->
+  <text x="77" y="474" font-size="12" fill="#6B7280">масив</text>
+  <g font-size="11" fill="#9AA5B1" text-anchor="middle">
+    <text x="180" y="437">1</text>
+    <text x="240" y="437">2</text>
+    <text x="300" y="437">3</text>
+    <text x="360" y="437">4</text>
+    <text x="420" y="437">5</text>
+    <text x="480" y="437">6</text>
+    <text x="540" y="437">7</text>
+  </g>
+  <g fill="#4C8BF5">
+    <rect x="154" y="445" width="52" height="46" rx="7"/>
+    <rect x="214" y="445" width="52" height="46" rx="7"/>
+    <rect x="274" y="445" width="52" height="46" rx="7"/>
+    <rect x="334" y="445" width="52" height="46" rx="7"/>
+    <rect x="394" y="445" width="52" height="46" rx="7"/>
+    <rect x="454" y="445" width="52" height="46" rx="7"/>
+    <rect x="514" y="445" width="52" height="46" rx="7" fill="#12B886"/>
+  </g>
+  <g font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="240" y="474">8</text>
+    <text x="360" y="474">4</text>
+    <text x="420" y="474">7</text>
+    <text x="480" y="474">5</text>
+  </g>
+  <g class="mv m15a" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="540" y="474">15</text>
+  </g>
+  <g class="mv m9a" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="300" y="474">9</text>
+  </g>
+  <g class="mv m12a" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="180" y="474">12</text>
+  </g>
+
+</svg>

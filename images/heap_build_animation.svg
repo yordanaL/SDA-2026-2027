@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="580" viewBox="0 0 720 580" role="img" aria-label="Изграждане на heap от масив чрез buildHeap — анимация">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .a { animation-duration: 16s; animation-iteration-count: infinite; animation-timing-function: step-end; }
+    .mv { animation-duration: 16s; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+    .lab { opacity: 0; font-size: 15px; font-weight: 700; }
+    .l0 { animation-name: l0; } .l1 { animation-name: l1; } .l2 { animation-name: l2; }
+    .l3 { animation-name: l3; } .l4 { animation-name: l4; }
+    @keyframes l0 { 0% { opacity: 1; } 7% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes l1 { 0% { opacity: 0; } 7% { opacity: 1; } 20% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes l2 { 0% { opacity: 0; } 22% { opacity: 1; } 42% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes l3 { 0% { opacity: 0; } 44% { opacity: 1; } 64% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes l4 { 0% { opacity: 0; } 66% { opacity: 1; } 100% { opacity: 1; } }
+    .ring { opacity: 0; fill: none; stroke: #F03E3E; stroke-width: 4; }
+    .k7 { animation-name: rh7; } .k2 { animation-name: rh2; } .k1 { animation-name: rh1; }
+    .k9 { animation-name: rh9; } .k4 { animation-name: rh4; } .kg { animation-name: rhg; stroke: #12B886; }
+    @keyframes rh7 { 0% { opacity: 0; } 7% { opacity: 1; } 20% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes rh2 { 0% { opacity: 0; } 7% { opacity: 1; } 20% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes rh1 { 0% { opacity: 0; } 22% { opacity: 1; } 40% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes rh9 { 0% { opacity: 0; } 22% { opacity: 1; } 40% { opacity: 0; } 44% { opacity: 1; } 62% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes rh4 { 0% { opacity: 0; } 44% { opacity: 1; } 64% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes rhg { 0% { opacity: 0; } 66% { opacity: 1; } 100% { opacity: 1; } }
+    .m9 { animation-name: m9; } .m1 { animation-name: m1; } .m4 { animation-name: m4; }
+    .m9a { animation-name: m9a; } .m1a { animation-name: m1a; } .m4a { animation-name: m4a; }
+    @keyframes m9 { 0%, 40% { transform: translate(0px, 0px); } 42%, 62% { transform: translate(-55px, -95px); } 64%, 100% { transform: translate(55px, -190px); } }
+    @keyframes m1 { 0%, 40% { transform: translate(0px, 0px); } 42%, 100% { transform: translate(55px, 95px); } }
+    @keyframes m4 { 0%, 62% { transform: translate(0px, 0px); } 64%, 100% { transform: translate(-110px, 95px); } }
+    @keyframes m9a { 0%, 40% { transform: translate(0px, 0px); } 42%, 62% { transform: translate(-180px, 0px); } 64%, 100% { transform: translate(-240px, 0px); } }
+    @keyframes m1a { 0%, 40% { transform: translate(0px, 0px); } 42%, 100% { transform: translate(180px, 0px); } }
+    @keyframes m4a { 0%, 62% { transform: translate(0px, 0px); } 64%, 100% { transform: translate(60px, 0px); } }
+  </style>
+  <rect x="0.5" y="0.5" width="719" height="579" rx="14" fill="#F8F9FA" stroke="#E4E7EB"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1F2933">Heapify на масив — buildHeap([4, 1, 7, 3, 9, 2])</text>
+
+  <!-- ръбове: слотовете са фиксирани -->
+  <g stroke="#1F2933" stroke-width="2">
+    <line x1="360" y1="100" x2="250" y2="195"/>
+    <line x1="360" y1="100" x2="470" y2="195"/>
+    <line x1="250" y1="195" x2="195" y2="290"/>
+    <line x1="250" y1="195" x2="305" y2="290"/>
+    <line x1="470" y1="195" x2="415" y2="290"/>
+  </g>
+
+  <!-- етикети на слотовете (неподвижни) -->
+  <g font-size="11" fill="#9AA5B1" text-anchor="middle">
+    <text x="360" y="134">[0]</text>
+    <text x="250" y="229">[1]</text>
+    <text x="470" y="229">[2]</text>
+    <text x="195" y="324">[3]</text>
+    <text x="305" y="324">[4]</text>
+    <text x="415" y="324">[5]</text>
+  </g>
+
+  <!-- неподвижни възли -->
+  <g>
+    <circle cx="470" cy="195" r="22" fill="#4C8BF5"/>
+    <text x="470" y="202" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">7</text>
+    <circle class="a ring k7" cx="470" cy="195" r="28"/>
+    <circle cx="195" cy="290" r="22" fill="#9BB7F7"/>
+    <text x="195" y="297" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">3</text>
+    <circle cx="415" cy="290" r="22" fill="#9BB7F7"/>
+    <text x="415" y="297" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">2</text>
+    <circle class="a ring k2" cx="415" cy="290" r="28"/>
+  </g>
+
+  <!-- движещи се елементи -->
+  <g class="mv m9">
+    <circle cx="305" cy="290" r="22" fill="#9BB7F7"/>
+    <text x="305" y="297" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">9</text>
+    <circle class="a ring k9" cx="305" cy="290" r="28"/>
+    <circle class="a ring kg" cx="305" cy="290" r="28"/>
+  </g>
+  <g class="mv m1">
+    <circle cx="250" cy="195" r="22" fill="#4C8BF5"/>
+    <text x="250" y="202" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">1</text>
+    <circle class="a ring k1" cx="250" cy="195" r="28"/>
+  </g>
+  <g class="mv m4">
+    <circle cx="360" cy="100" r="22" fill="#4C8BF5"/>
+    <text x="360" y="107" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">4</text>
+    <circle class="a ring k4" cx="360" cy="100" r="28"/>
+  </g>
+
+  <!-- масив -->
+  <text x="92" y="474" font-size="12" fill="#6B7280">масив</text>
+  <g font-size="11" fill="#9AA5B1" text-anchor="middle">
+    <text x="210" y="437">0</text>
+    <text x="270" y="437">1</text>
+    <text x="330" y="437">2</text>
+    <text x="390" y="437">3</text>
+    <text x="450" y="437">4</text>
+    <text x="510" y="437">5</text>
+  </g>
+  <g fill="#4C8BF5">
+    <rect x="184" y="445" width="52" height="46" rx="7"/>
+    <rect x="244" y="445" width="52" height="46" rx="7"/>
+    <rect x="304" y="445" width="52" height="46" rx="7"/>
+    <rect x="364" y="445" width="52" height="46" rx="7"/>
+    <rect x="424" y="445" width="52" height="46" rx="7"/>
+    <rect x="484" y="445" width="52" height="46" rx="7"/>
+  </g>
+  <g font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="330" y="474">7</text>
+    <text x="390" y="474">3</text>
+    <text x="510" y="474">2</text>
+  </g>
+  <g class="mv m9a" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="450" y="474">9</text>
+  </g>
+  <g class="mv m1a" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="270" y="474">1</text>
+  </g>
+  <g class="mv m4a" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="210" y="474">4</text>
+  </g>
+
+  <!-- надписи -->
+  <text class="a lab l0" x="360" y="530" text-anchor="middle" fill="#4C8BF5">buildHeap: обхождаме възлите с деца от n/2 − 1 до 0</text>
+  <text class="a lab l1" x="360" y="530" text-anchor="middle" fill="#F59F00">i = 2 (7): 7 ≥ 2 → без размяна — листата вече са валидни</text>
+  <text class="a lab l2" x="360" y="530" text-anchor="middle" fill="#F03E3E">i = 1 (1): 1 &lt; 9 → размяна с дясното дете</text>
+  <text class="a lab l3" x="360" y="530" text-anchor="middle" fill="#F03E3E">i = 0 (4): 4 &lt; 9 → размяна; после 4 ≥ децата → стоп</text>
+  <text class="a lab l4" x="360" y="530" text-anchor="middle" fill="#12B886">готово: [9, 4, 7, 3, 1, 2] — валиден max heap · buildHeap е O(N)</text>
+  <text x="360" y="560" text-anchor="middle" font-size="12" fill="#6B7280">Обхождаме от последния родител към корена — прилагаме siftDown само там, където има деца</text>
+</svg>
