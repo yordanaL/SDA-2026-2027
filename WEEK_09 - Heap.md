@@ -237,12 +237,12 @@ while (!pq.empty()) {
 
 ### Medium
 
-- [Max Score After K Operations](https://leetcode.com/problems/maximal-score-after-applying-k-operations/)
-- [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)
 - [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)
 - [K-ти най-малък елемент в поток от данни](https://www.hackerrank.com/contests/k5-2025-2026/challenges/zad2/problem) (HackerRank: K5 2025-2026)
-- [Task Scheduler](https://leetcode.com/problems/task-scheduler/)
+- [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)
+- [Max Score After K Operations](https://leetcode.com/problems/maximal-score-after-applying-k-operations/)
 - [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/description/) (HackerRank: [Фитнес зала](https://www.hackerrank.com/contests/sda-test4-2022-2023-343rrsdfs/challenges/challenge-3768/problem))
+- [Task Scheduler](https://leetcode.com/problems/task-scheduler/)
 - [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/) (HackerRank: [Магазин за баници](https://www.hackerrank.com/contests/sda-hw-8-2022/challenges/fullstack-developer))
 
 ### Hard
