@@ -19,5 +19,6 @@
 | 07 | [Hashmap and Hashset](WEEK_07%20-%20Hashmap%20and%20Hashset.md) |
 | 08 | [Dynamic Programming](WEEK_08%20-%20Dynamic%20Programming.md) |
 | 09 | [Heap](WEEK_09%20-%20Heap.md) |
+| 10 | [Heap Theory (bonus)](WEEK_10%20-%20Bonus%20-%20Heap%20Theory.md) |
 
 ---

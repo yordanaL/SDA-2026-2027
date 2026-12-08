@@ -43,12 +43,12 @@
 
   <!-- етикети на слотовете (неподвижни) -->
   <g font-size="11" fill="#9AA5B1" text-anchor="middle">
-    <text x="360" y="134">[0]</text>
-    <text x="250" y="229">[1]</text>
-    <text x="470" y="229">[2]</text>
-    <text x="195" y="324">[3]</text>
-    <text x="305" y="324">[4]</text>
-    <text x="415" y="324">[5]</text>
+    <text x="360" y="134">[1]</text>
+    <text x="250" y="229">[2]</text>
+    <text x="470" y="229">[3]</text>
+    <text x="195" y="324">[4]</text>
+    <text x="305" y="324">[5]</text>
+    <text x="415" y="324">[6]</text>
   </g>
 
   <!-- неподвижни възли -->
@@ -84,12 +84,12 @@
   <!-- масив -->
   <text x="92" y="474" font-size="12" fill="#6B7280">масив</text>
   <g font-size="11" fill="#9AA5B1" text-anchor="middle">
-    <text x="210" y="437">0</text>
-    <text x="270" y="437">1</text>
-    <text x="330" y="437">2</text>
-    <text x="390" y="437">3</text>
-    <text x="450" y="437">4</text>
-    <text x="510" y="437">5</text>
+    <text x="210" y="437">1</text>
+    <text x="270" y="437">2</text>
+    <text x="330" y="437">3</text>
+    <text x="390" y="437">4</text>
+    <text x="450" y="437">5</text>
+    <text x="510" y="437">6</text>
   </g>
   <g fill="#4C8BF5">
     <rect x="184" y="445" width="52" height="46" rx="7"/>
@@ -115,10 +115,10 @@
   </g>
 
   <!-- надписи -->
-  <text class="a lab l0" x="360" y="530" text-anchor="middle" fill="#4C8BF5">buildHeap: обхождаме възлите с деца от n/2 − 1 до 0</text>
-  <text class="a lab l1" x="360" y="530" text-anchor="middle" fill="#F59F00">i = 2 (7): 7 ≥ 2 → без размяна — листата вече са валидни</text>
-  <text class="a lab l2" x="360" y="530" text-anchor="middle" fill="#F03E3E">i = 1 (1): 1 &lt; 9 → размяна с дясното дете</text>
-  <text class="a lab l3" x="360" y="530" text-anchor="middle" fill="#F03E3E">i = 0 (4): 4 &lt; 9 → размяна; после 4 ≥ децата → стоп</text>
+  <text class="a lab l0" x="360" y="530" text-anchor="middle" fill="#4C8BF5">buildHeap: обхождаме възлите с деца от n/2 до 1</text>
+  <text class="a lab l1" x="360" y="530" text-anchor="middle" fill="#F59F00">i = 3 (7): 7 ≥ 2 → без размяна — листата вече са валидни</text>
+  <text class="a lab l2" x="360" y="530" text-anchor="middle" fill="#F03E3E">i = 2 (1): 1 &lt; 9 → размяна с дясното дете</text>
+  <text class="a lab l3" x="360" y="530" text-anchor="middle" fill="#F03E3E">i = 1 (4): 4 &lt; 9 → размяна; после 4 ≥ децата → стоп</text>
   <text class="a lab l4" x="360" y="530" text-anchor="middle" fill="#12B886">готово: [9, 4, 7, 3, 1, 2] — валиден max heap · buildHeap е O(N)</text>
   <text x="360" y="560" text-anchor="middle" font-size="12" fill="#6B7280">Обхождаме от последния родител към корена — прилагаме siftDown само там, където има деца</text>
 </svg>
