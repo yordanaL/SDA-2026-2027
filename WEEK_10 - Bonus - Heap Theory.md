@@ -162,13 +162,4 @@ for (int x : v)
 
 ### Medium
 
-- [Special Triples](https://www.hackerrank.com/contests/sda-hw-9-2022/challenges/challenge-3771/)
-- [Task Scheduler](https://leetcode.com/problems/task-scheduler/)
 - [Car Pooling](https://leetcode.com/problems/car-pooling/)
-- [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/) (HackerRank: [Магазин за баници](https://www.hackerrank.com/contests/sda-hw-8-2022/challenges/fullstack-developer))
-- [Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii/)
-- [Contiguous Array](https://leetcode.com/problems/contiguous-array/) (HackerRank: [0-1 Subarray](https://www.hackerrank.com/contests/sda-homework-9/challenges/0-1-1))
-
-### Hard
-
-- [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) (HackerRank: [Find the Running Median](https://www.hackerrank.com/challenges/find-the-running-median/problem))
