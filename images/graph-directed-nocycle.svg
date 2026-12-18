@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="260" viewBox="0 0 300 260">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker></defs>
+  <g stroke="#1F2933" stroke-width="2" fill="none" stroke-linecap="round">
+    <line x1="92.0" y1="60.0" x2="208.0" y2="60.0" marker-end="url(#ar)"/>
+    <line x1="81.5" y1="78.7" x2="138.5" y2="171.3" marker-end="url(#ar)"/>
+    <line x1="218.5" y1="78.7" x2="161.5" y2="171.3" marker-end="url(#ar)"/>
+  </g>
+  <g>
+    <circle cx="70" cy="60" r="22" fill="#4C8BF5"/>
+    <text x="70" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">0</text>
+    <circle cx="230" cy="60" r="22" fill="#4C8BF5"/>
+    <text x="230" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
+    <circle cx="150" cy="190" r="22" fill="#4C8BF5"/>
+    <text x="150" y="196" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+</svg>

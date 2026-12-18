@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="330" viewBox="0 0 370 330">
+  <g stroke="#1F2933" stroke-width="2" fill="none" stroke-linecap="round">
+    <line x1="137.1" y1="67.8" x2="82.9" y2="142.2"/>
+    <line x1="162.9" y1="67.8" x2="217.1" y2="142.2"/>
+    <line x1="218.2" y1="178.6" x2="171.8" y2="251.4"/>
+    <line x1="241.8" y1="178.6" x2="288.2" y2="251.4"/>
+  </g>
+  <g>
+    <circle cx="150" cy="50" r="22" fill="#4C8BF5"/>
+    <text x="150" y="56" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">0</text>
+    <circle cx="70" cy="160" r="22" fill="#4C8BF5"/>
+    <text x="70" y="166" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
+    <circle cx="230" cy="160" r="22" fill="#4C8BF5"/>
+    <text x="230" y="166" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">2</text>
+    <circle cx="160" cy="270" r="22" fill="#4C8BF5"/>
+    <text x="160" y="276" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">3</text>
+    <circle cx="300" cy="270" r="22" fill="#4C8BF5"/>
+    <text x="300" y="276" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">4</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="350" viewBox="0 0 320 350">
+  <g stroke="#1F2933" stroke-width="2" fill="none" stroke-linecap="round">
+    <line x1="102.0" y1="50.0" x2="218.0" y2="50.0"/>
+    <line x1="80.0" y1="72.0" x2="80.0" y2="158.0"/>
+    <line x1="222.9" y1="63.9" x2="97.1" y2="166.1"/>
+    <line x1="240.0" y1="72.0" x2="240.0" y2="158.0"/>
+    <line x1="92.9" y1="197.8" x2="147.1" y2="272.2"/>
+    <line x1="227.1" y1="197.8" x2="172.9" y2="272.2"/>
+  </g>
+  <g>
+    <circle cx="80" cy="50" r="22" fill="#4C8BF5"/>
+    <text x="80" y="56" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">0</text>
+    <circle cx="240" cy="50" r="22" fill="#4C8BF5"/>
+    <text x="240" y="56" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
+    <circle cx="80" cy="180" r="22" fill="#4C8BF5"/>
+    <text x="80" y="186" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">2</text>
+    <circle cx="240" cy="180" r="22" fill="#4C8BF5"/>
+    <text x="240" y="186" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">3</text>
+    <circle cx="160" cy="290" r="22" fill="#4C8BF5"/>
+    <text x="160" y="296" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">4</text>
+  </g>
+</svg>

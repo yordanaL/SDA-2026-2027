@@ -20,5 +20,6 @@
 | 08 | [Dynamic Programming](WEEK_08%20-%20Dynamic%20Programming.md) |
 | 09 | [Heap](WEEK_09%20-%20Heap.md) |
 | 10 | [Heap Theory (bonus)](WEEK_10%20-%20Bonus%20-%20Heap%20Theory.md) |
+| 11 | [Graphs](WEEK_11%20-%20Graphs.md) |
 
 ---
