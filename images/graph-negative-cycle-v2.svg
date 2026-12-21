@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="470" viewBox="0 0 700 470">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker><marker id="arb" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4C8BF5"/></marker><marker id="arg" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12B886"/></marker><marker id="arred" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F03E3E"/></marker><marker id="aror" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59F00"/></marker></defs>
+<line x1="90.8" y1="239.7" x2="214.2" y2="120.3" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="95.1" y1="263.9" x2="369.9" y2="386.1" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="252.0" y1="103.8" x2="398.0" y2="96.2" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="417.8" y1="116.9" x2="392.2" y2="373.1" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="379.4" y1="375.7" x2="240.6" y2="124.3" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="408.7" y1="383.4" x2="596.3" y2="266.6" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="250.5" y1="113.0" x2="594.5" y2="247.0" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="252.0" y1="103.8" x2="398.0" y2="96.2" stroke="#F03E3E" stroke-width="4" marker-end="url(#arred)"/>
+<line x1="417.8" y1="116.9" x2="392.2" y2="373.1" stroke="#F03E3E" stroke-width="4" marker-end="url(#arred)"/>
+<line x1="379.4" y1="375.7" x2="240.6" y2="124.3" stroke="#F03E3E" stroke-width="4" marker-end="url(#arred)"/>
+<text x="142" y="160" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">2</text>
+<text x="216" y="344" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">4</text>
+<text x="322" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">3</text>
+<text x="438" y="250" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">-7</text>
+<text x="252" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">1</text>
+<text x="512" y="348" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">5</text>
+<text x="344" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">9</text>
+<circle cx="75" cy="255" r="22" fill="#4C8BF5"/><text x="75" y="261.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">0</text>
+<circle cx="230" cy="105" r="22" fill="#4C8BF5"/><text x="230" y="111.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
+<circle cx="390" cy="395" r="22" fill="#4C8BF5"/><text x="390" y="401.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">2</text>
+<circle cx="420" cy="95" r="22" fill="#4C8BF5"/><text x="420" y="101.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">3</text>
+<circle cx="615" cy="255" r="22" fill="#4C8BF5"/><text x="615" y="261.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">4</text>
+<circle cx="230" cy="105" r="28" fill="none" stroke="#F03E3E" stroke-width="4"/>
+<circle cx="390" cy="395" r="28" fill="none" stroke="#F03E3E" stroke-width="4"/>
+<circle cx="420" cy="95" r="28" fill="none" stroke="#F03E3E" stroke-width="4"/>
+<circle cx="75" cy="255" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+</svg>

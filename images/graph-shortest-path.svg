@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker><marker id="arb" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4C8BF5"/></marker><marker id="arg" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12B886"/></marker><marker id="arred" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F03E3E"/></marker><marker id="aror" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59F00"/></marker></defs>
+<line x1="97.6" y1="216.8" x2="222.4" y2="123.2" stroke="#1F2933" stroke-width="2"/>
+<line x1="97.6" y1="243.2" x2="222.4" y2="336.8" stroke="#1F2933" stroke-width="2"/>
+<line x1="262.0" y1="110.0" x2="398.0" y2="110.0" stroke="#1F2933" stroke-width="2"/>
+<line x1="253.2" y1="127.6" x2="406.8" y2="332.4" stroke="#1F2933" stroke-width="2"/>
+<line x1="262.0" y1="350.0" x2="398.0" y2="350.0" stroke="#1F2933" stroke-width="2"/>
+<line x1="437.6" y1="123.2" x2="562.4" y2="216.8" stroke="#1F2933" stroke-width="2"/>
+<line x1="437.6" y1="336.8" x2="562.4" y2="243.2" stroke="#1F2933" stroke-width="2"/>
+<line x1="97.6" y1="243.2" x2="222.4" y2="336.8" stroke="#12B886" stroke-width="4"/>
+<line x1="262.0" y1="350.0" x2="398.0" y2="350.0" stroke="#12B886" stroke-width="4"/>
+<line x1="437.6" y1="336.8" x2="562.4" y2="243.2" stroke="#12B886" stroke-width="4"/>
+<text x="170" y="183" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">4</text>
+<text x="150" y="303" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">2</text>
+<text x="330" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">3</text>
+<text x="317" y="240" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">7</text>
+<text x="330" y="334" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">6</text>
+<text x="490" y="183" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">5</text>
+<text x="510" y="303" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">1</text>
+<circle cx="80" cy="230" r="22" fill="#12B886"/><text x="80" y="236.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">0</text>
+<circle cx="240" cy="110" r="22" fill="#4C8BF5"/><text x="240" y="116.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
+<circle cx="240" cy="350" r="22" fill="#12B886"/><text x="240" y="356.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">2</text>
+<circle cx="420" cy="110" r="22" fill="#4C8BF5"/><text x="420" y="116.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">3</text>
+<circle cx="420" cy="350" r="22" fill="#12B886"/><text x="420" y="356.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">4</text>
+<circle cx="580" cy="230" r="22" fill="#12B886"/><text x="580" y="236.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">5</text>
+<circle cx="80" cy="230" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+</svg>

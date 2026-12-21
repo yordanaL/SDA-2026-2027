@@ -21,5 +21,6 @@
 | 09 | [Heap](WEEK_09%20-%20Heap.md) |
 | 10 | [Heap Theory (bonus)](WEEK_10%20-%20Bonus%20-%20Heap%20Theory.md) |
 | 11 | [Graphs](WEEK_11%20-%20Graphs.md) |
+| 12 | [Shortest Path](WEEK_12%20-%20Shortest%20Path.md) |
 
 ---

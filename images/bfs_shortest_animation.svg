@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;}
+.x{animation-duration:30s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;}
+.tb01{animation-name:tb01;}
+@keyframes tb01{0%{opacity:0} 6%{opacity:0} 7.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.tb02{animation-name:tb02;}
+@keyframes tb02{0%{opacity:0} 9%{opacity:0} 10.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.tb13{animation-name:tb13;}
+@keyframes tb13{0%{opacity:0} 18%{opacity:0} 19.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.tb24{animation-name:tb24;}
+@keyframes tb24{0%{opacity:0} 30%{opacity:0} 31.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.tb35{animation-name:tb35;}
+@keyframes tb35{0%{opacity:0} 42%{opacity:0} 43.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.tb46{animation-name:tb46;}
+@keyframes tb46{0%{opacity:0} 54%{opacity:0} 55.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.fl0{animation-name:fl0;}
+@keyframes fl0{0%{opacity:0} 45%{opacity:0} 46.2%{opacity:1} 47.8%{opacity:1} 49%{opacity:0} 100%{opacity:0}}
+.fl1{animation-name:fl1;}
+@keyframes fl1{0%{opacity:0} 57%{opacity:0} 58.2%{opacity:1} 59.8%{opacity:1} 61%{opacity:0} 100%{opacity:0}}
+.fl2{animation-name:fl2;}
+@keyframes fl2{0%{opacity:0} 67%{opacity:0} 68.2%{opacity:1} 69.8%{opacity:1} 71%{opacity:0} 100%{opacity:0}}
+.fp02{animation-name:fp02;}
+@keyframes fp02{0%{opacity:0} 88%{opacity:0} 89.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.fp24{animation-name:fp24;}
+@keyframes fp24{0%{opacity:0} 88%{opacity:0} 89.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.fp46{animation-name:fp46;}
+@keyframes fp46{0%{opacity:0} 88%{opacity:0} 89.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.fd1{animation-name:fd1;}
+@keyframes fd1{0%{opacity:0} 7%{opacity:0} 8.2%{opacity:1} 14.8%{opacity:1} 16%{opacity:0} 100%{opacity:0}}
+.fd2{animation-name:fd2;}
+@keyframes fd2{0%{opacity:0} 10%{opacity:0} 11.2%{opacity:1} 26.8%{opacity:1} 28%{opacity:0} 100%{opacity:0}}
+.fd3{animation-name:fd3;}
+@keyframes fd3{0%{opacity:0} 19%{opacity:0} 20.2%{opacity:1} 38.8%{opacity:1} 40%{opacity:0} 100%{opacity:0}}
+.fd4{animation-name:fd4;}
+@keyframes fd4{0%{opacity:0} 31%{opacity:0} 32.2%{opacity:1} 50.8%{opacity:1} 52%{opacity:0} 100%{opacity:0}}
+.fd5{animation-name:fd5;}
+@keyframes fd5{0%{opacity:0} 43%{opacity:0} 44.2%{opacity:1} 62.8%{opacity:1} 64%{opacity:0} 100%{opacity:0}}
+.fd6{animation-name:fd6;}
+@keyframes fd6{0%{opacity:0} 55%{opacity:0} 56.2%{opacity:1} 74.8%{opacity:1} 76%{opacity:0} 100%{opacity:0}}
+.cu0{animation-name:cu0;}
+@keyframes cu0{0%{opacity:0} 4%{opacity:0} 5.2%{opacity:1} 14.8%{opacity:1} 16%{opacity:0} 100%{opacity:0}}
+.cu1{animation-name:cu1;}
+@keyframes cu1{0%{opacity:0} 16%{opacity:0} 17.2%{opacity:1} 26.8%{opacity:1} 28%{opacity:0} 100%{opacity:0}}
+.cu2{animation-name:cu2;}
+@keyframes cu2{0%{opacity:0} 28%{opacity:0} 29.2%{opacity:1} 38.8%{opacity:1} 40%{opacity:0} 100%{opacity:0}}
+.cu3{animation-name:cu3;}
+@keyframes cu3{0%{opacity:0} 40%{opacity:0} 41.2%{opacity:1} 50.8%{opacity:1} 52%{opacity:0} 100%{opacity:0}}
+.cu4{animation-name:cu4;}
+@keyframes cu4{0%{opacity:0} 52%{opacity:0} 53.2%{opacity:1} 62.8%{opacity:1} 64%{opacity:0} 100%{opacity:0}}
+.cu5{animation-name:cu5;}
+@keyframes cu5{0%{opacity:0} 64%{opacity:0} 65.2%{opacity:1} 74.8%{opacity:1} 76%{opacity:0} 100%{opacity:0}}
+.cu6{animation-name:cu6;}
+@keyframes cu6{0%{opacity:0} 76%{opacity:0} 77.2%{opacity:1} 86.8%{opacity:1} 88%{opacity:0} 100%{opacity:0}}
+.dn0{animation-name:dn0;}
+@keyframes dn0{0%{opacity:0} 16%{opacity:0} 17.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dn1{animation-name:dn1;}
+@keyframes dn1{0%{opacity:0} 28%{opacity:0} 29.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dn2{animation-name:dn2;}
+@keyframes dn2{0%{opacity:0} 40%{opacity:0} 41.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dn3{animation-name:dn3;}
+@keyframes dn3{0%{opacity:0} 52%{opacity:0} 53.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dn4{animation-name:dn4;}
+@keyframes dn4{0%{opacity:0} 64%{opacity:0} 65.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dn5{animation-name:dn5;}
+@keyframes dn5{0%{opacity:0} 76%{opacity:0} 77.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dn6{animation-name:dn6;}
+@keyframes dn6{0%{opacity:0} 88%{opacity:0} 89.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.iu1{animation-name:iu1;}
+@keyframes iu1{0%{opacity:0} 1.2%{opacity:1} 5.8%{opacity:1} 7%{opacity:0} 100%{opacity:0}}
+.id1{animation-name:id1;}
+@keyframes id1{0%{opacity:0} 7%{opacity:0} 8.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.iu2{animation-name:iu2;}
+@keyframes iu2{0%{opacity:0} 1.2%{opacity:1} 8.8%{opacity:1} 10%{opacity:0} 100%{opacity:0}}
+.id2{animation-name:id2;}
+@keyframes id2{0%{opacity:0} 10%{opacity:0} 11.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.iu3{animation-name:iu3;}
+@keyframes iu3{0%{opacity:0} 1.2%{opacity:1} 17.8%{opacity:1} 19%{opacity:0} 100%{opacity:0}}
+.id3{animation-name:id3;}
+@keyframes id3{0%{opacity:0} 19%{opacity:0} 20.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.iu4{animation-name:iu4;}
+@keyframes iu4{0%{opacity:0} 1.2%{opacity:1} 29.8%{opacity:1} 31%{opacity:0} 100%{opacity:0}}
+.id4{animation-name:id4;}
+@keyframes id4{0%{opacity:0} 31%{opacity:0} 32.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.iu5{animation-name:iu5;}
+@keyframes iu5{0%{opacity:0} 1.2%{opacity:1} 41.8%{opacity:1} 43%{opacity:0} 100%{opacity:0}}
+.id5{animation-name:id5;}
+@keyframes id5{0%{opacity:0} 43%{opacity:0} 44.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.iu6{animation-name:iu6;}
+@keyframes iu6{0%{opacity:0} 1.2%{opacity:1} 53.8%{opacity:1} 55%{opacity:0} 100%{opacity:0}}
+.id6{animation-name:id6;}
+@keyframes id6{0%{opacity:0} 55%{opacity:0} 56.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker><marker id="arb" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4C8BF5"/></marker><marker id="arg" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12B886"/></marker><marker id="arred" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F03E3E"/></marker><marker id="aror" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59F00"/></marker></defs>
+<line x1="97.6" y1="216.8" x2="222.4" y2="123.2" stroke="#1F2933" stroke-width="2"/>
+<line x1="97.6" y1="243.2" x2="222.4" y2="336.8" stroke="#1F2933" stroke-width="2"/>
+<line x1="262.0" y1="110.0" x2="378.0" y2="110.0" stroke="#1F2933" stroke-width="2"/>
+<line x1="262.0" y1="350.0" x2="378.0" y2="350.0" stroke="#1F2933" stroke-width="2"/>
+<line x1="400.0" y1="132.0" x2="400.0" y2="328.0" stroke="#1F2933" stroke-width="2"/>
+<line x1="422.0" y1="110.0" x2="538.0" y2="110.0" stroke="#1F2933" stroke-width="2"/>
+<line x1="422.0" y1="350.0" x2="538.0" y2="350.0" stroke="#1F2933" stroke-width="2"/>
+<line x1="560.0" y1="132.0" x2="560.0" y2="328.0" stroke="#1F2933" stroke-width="2"/>
+<line class="x tb01" x1="97.6" y1="216.8" x2="222.4" y2="123.2" stroke="#4C8BF5" stroke-width="3"/>
+<line class="x tb02" x1="97.6" y1="243.2" x2="222.4" y2="336.8" stroke="#4C8BF5" stroke-width="3"/>
+<line class="x tb13" x1="262.0" y1="110.0" x2="378.0" y2="110.0" stroke="#4C8BF5" stroke-width="3"/>
+<line class="x tb24" x1="262.0" y1="350.0" x2="378.0" y2="350.0" stroke="#4C8BF5" stroke-width="3"/>
+<line class="x tb35" x1="422.0" y1="110.0" x2="538.0" y2="110.0" stroke="#4C8BF5" stroke-width="3"/>
+<line class="x tb46" x1="422.0" y1="350.0" x2="538.0" y2="350.0" stroke="#4C8BF5" stroke-width="3"/>
+<line class="x fl0" x1="400.0" y1="132.0" x2="400.0" y2="328.0" stroke="#F03E3E" stroke-width="3"/>
+<line class="x fl1" x1="400.0" y1="132.0" x2="400.0" y2="328.0" stroke="#F03E3E" stroke-width="3"/>
+<line class="x fl2" x1="560.0" y1="132.0" x2="560.0" y2="328.0" stroke="#F03E3E" stroke-width="3"/>
+<line class="x fp02" x1="97.6" y1="243.2" x2="222.4" y2="336.8" stroke="#12B886" stroke-width="4"/>
+<line class="x fp24" x1="262.0" y1="350.0" x2="378.0" y2="350.0" stroke="#12B886" stroke-width="4"/>
+<line class="x fp46" x1="422.0" y1="350.0" x2="538.0" y2="350.0" stroke="#12B886" stroke-width="4"/>
+<circle cx="80" cy="230" r="22" fill="#4C8BF5"/><text x="80" y="236.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">0</text>
+<circle cx="240" cy="110" r="22" fill="#4C8BF5"/><text x="240" y="116.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
+<circle cx="240" cy="350" r="22" fill="#4C8BF5"/><text x="240" y="356.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">2</text>
+<circle cx="400" cy="110" r="22" fill="#4C8BF5"/><text x="400" y="116.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">3</text>
+<circle cx="400" cy="350" r="22" fill="#4C8BF5"/><text x="400" y="356.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">4</text>
+<circle cx="560" cy="110" r="22" fill="#4C8BF5"/><text x="560" y="116.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">5</text>
+<circle cx="560" cy="350" r="22" fill="#4C8BF5"/><text x="560" y="356.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">6</text>
+<circle class="x fd1" cx="240" cy="110" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<circle class="x fd2" cx="240" cy="350" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<circle class="x fd3" cx="400" cy="110" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<circle class="x fd4" cx="400" cy="350" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<circle class="x fd5" cx="560" cy="110" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<circle class="x fd6" cx="560" cy="350" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<circle class="x cu0" cx="80" cy="230" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+<circle class="x cu1" cx="240" cy="110" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+<circle class="x cu2" cx="240" cy="350" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+<circle class="x cu3" cx="400" cy="110" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+<circle class="x cu4" cx="400" cy="350" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+<circle class="x cu5" cx="560" cy="110" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+<circle class="x cu6" cx="560" cy="350" r="28" fill="none" stroke="#F59F00" stroke-width="4"/>
+<circle class="x dn0" cx="80" cy="230" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x dn1" cx="240" cy="110" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x dn2" cx="240" cy="350" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x dn3" cx="400" cy="110" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x dn4" cx="400" cy="350" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x dn5" cx="560" cy="110" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x dn6" cx="560" cy="350" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<text x="80" y="274" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = 0</text>
+<text class="x iu1" x="240" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = ∞</text>
+<text class="x id1" x="240" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = 1</text>
+<text class="x iu2" x="240" y="394" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = ∞</text>
+<text class="x id2" x="240" y="394" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = 1</text>
+<text class="x iu3" x="400" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = ∞</text>
+<text class="x id3" x="400" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = 2</text>
+<text class="x iu4" x="400" y="394" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = ∞</text>
+<text class="x id4" x="400" y="394" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = 2</text>
+<text class="x iu5" x="560" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = ∞</text>
+<text class="x id5" x="560" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = 3</text>
+<text class="x iu6" x="560" y="394" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = ∞</text>
+<text class="x id6" x="560" y="394" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2933">d = 3</text>
+</svg>

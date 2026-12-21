@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="470" viewBox="0 0 470 470">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;}
+.x{animation-duration:30s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;}
+.sc0{animation-name:sc0;}
+@keyframes sc0{0%{opacity:0} 9%{opacity:0} 10.2%{opacity:1} 11.8%{opacity:1} 13%{opacity:0} 100%{opacity:0}}
+.rl0{animation-name:rl0;}
+@keyframes rl0{0%{opacity:0} 13%{opacity:0} 14.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.sc1{animation-name:sc1;}
+@keyframes sc1{0%{opacity:0} 31%{opacity:0} 32.2%{opacity:1} 33.8%{opacity:1} 35%{opacity:0} 100%{opacity:0}}
+.rl1{animation-name:rl1;}
+@keyframes rl1{0%{opacity:0} 35%{opacity:0} 36.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.sc2{animation-name:sc2;}
+@keyframes sc2{0%{opacity:0} 51%{opacity:0} 52.2%{opacity:1} 53.8%{opacity:1} 55%{opacity:0} 100%{opacity:0}}
+.rl2{animation-name:rl2;}
+@keyframes rl2{0%{opacity:0} 55%{opacity:0} 56.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.fpsu{animation-name:fpsu;}
+@keyframes fpsu{0%{opacity:0} 72%{opacity:0} 73.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.fpuv{animation-name:fpuv;}
+@keyframes fpuv{0%{opacity:0} 72%{opacity:0} 73.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dns{animation-name:dns;}
+@keyframes dns{0%{opacity:0} 1.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dnu{animation-name:dnu;}
+@keyframes dnu{0%{opacity:0} 16%{opacity:0} 17.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.dnv{animation-name:dnv;}
+@keyframes dnv{0%{opacity:0} 58%{opacity:0} 59.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.fs0{animation-name:fs0;}
+@keyframes fs0{0%{opacity:0} 13%{opacity:0} 14%{opacity:1} 15%{opacity:1} 16%{opacity:0} 100%{opacity:0}}
+.fs1{animation-name:fs1;}
+@keyframes fs1{0%{opacity:0} 35%{opacity:0} 36%{opacity:1} 37%{opacity:1} 38%{opacity:0} 100%{opacity:0}}
+.fs2{animation-name:fs2;}
+@keyframes fs2{0%{opacity:0} 55%{opacity:0} 56%{opacity:1} 57%{opacity:1} 58%{opacity:0} 100%{opacity:0}}
+.ha0{animation-name:ha0;}
+@keyframes ha0{0%{opacity:0} 2%{opacity:0} 3%{opacity:1} 4%{opacity:1} 5%{opacity:0} 100%{opacity:0}}
+.ha1{animation-name:ha1;}
+@keyframes ha1{0%{opacity:0} 13%{opacity:0} 14%{opacity:1} 15%{opacity:1} 16%{opacity:0} 100%{opacity:0}}
+.ha2{animation-name:ha2;}
+@keyframes ha2{0%{opacity:0} 35%{opacity:0} 36%{opacity:1} 37%{opacity:1} 38%{opacity:0} 55%{opacity:0} 56%{opacity:1} 57%{opacity:1} 58%{opacity:0} 100%{opacity:0}}
+.av10{animation-name:av10;}
+@keyframes av10{0%{opacity:0} 1.2%{opacity:1} 11.8%{opacity:1} 13%{opacity:0} 100%{opacity:0}}
+.av11{animation-name:av11;}
+@keyframes av11{0%{opacity:0} 13%{opacity:0} 14.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+.av20{animation-name:av20;}
+@keyframes av20{0%{opacity:0} 1.2%{opacity:1} 33.8%{opacity:1} 35%{opacity:0} 100%{opacity:0}}
+.av21{animation-name:av21;}
+@keyframes av21{0%{opacity:0} 35%{opacity:0} 36.2%{opacity:1} 53.8%{opacity:1} 55%{opacity:0} 100%{opacity:0}}
+.av22{animation-name:av22;}
+@keyframes av22{0%{opacity:0} 55%{opacity:0} 56.2%{opacity:1} 98.8%{opacity:1} 100%{opacity:0}}
+</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker><marker id="arb" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4C8BF5"/></marker><marker id="arg" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12B886"/></marker><marker id="arred" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F03E3E"/></marker><marker id="aror" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59F00"/></marker></defs>
+<line x1="120.0" y1="180.8" x2="340.0" y2="79.2" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="120.5" y1="197.9" x2="339.5" y2="282.1" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="360.0" y1="92.0" x2="360.0" y2="268.0" stroke="#1F2933" stroke-width="2" marker-end="url(#ar)"/>
+<line class="x sc0" x1="120.0" y1="180.8" x2="340.0" y2="79.2" stroke="#F59F00" stroke-width="3" marker-end="url(#aror)"/>
+<line class="x rl0" x1="120.0" y1="180.8" x2="340.0" y2="79.2" stroke="#4C8BF5" stroke-width="3" marker-end="url(#arb)"/>
+<line class="x sc1" x1="120.5" y1="197.9" x2="339.5" y2="282.1" stroke="#F59F00" stroke-width="3" marker-end="url(#aror)"/>
+<line class="x rl1" x1="120.5" y1="197.9" x2="339.5" y2="282.1" stroke="#4C8BF5" stroke-width="3" marker-end="url(#arb)"/>
+<line class="x sc2" x1="360.0" y1="92.0" x2="360.0" y2="268.0" stroke="#F59F00" stroke-width="3" marker-end="url(#aror)"/>
+<line class="x rl2" x1="360.0" y1="92.0" x2="360.0" y2="268.0" stroke="#4C8BF5" stroke-width="3" marker-end="url(#arb)"/>
+<text x="223" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">2</text>
+<text x="224" y="255" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">12</text>
+<text x="378" y="185" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">5</text>
+<circle cx="100" cy="190" r="22" fill="#4C8BF5"/><text x="100" y="196.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">s</text>
+<circle cx="360" cy="70" r="22" fill="#4C8BF5"/><text x="360" y="76.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">u</text>
+<circle cx="360" cy="290" r="22" fill="#4C8BF5"/><text x="360" y="296.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">v</text>
+<line class="x fpsu" x1="120.0" y1="180.8" x2="340.0" y2="79.2" stroke="#12B886" stroke-width="4" marker-end="url(#arg)"/>
+<line class="x fpuv" x1="360.0" y1="92.0" x2="360.0" y2="268.0" stroke="#12B886" stroke-width="4" marker-end="url(#arg)"/>
+<circle class="x dns" cx="100" cy="190" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x dnu" cx="360" cy="70" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x dnv" cx="360" cy="290" r="28" fill="none" stroke="#12B886" stroke-width="4"/>
+<circle class="x fs0" cx="360" cy="70" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<circle class="x fs1" cx="360" cy="290" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<circle class="x fs2" cx="360" cy="290" r="28" fill="none" stroke="#74C0FC" stroke-width="4"/>
+<rect x="126" y="380" width="70" height="44" rx="8" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="2"/>
+<rect x="202" y="380" width="70" height="44" rx="8" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="2"/>
+<rect x="278" y="380" width="70" height="44" rx="8" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="2"/>
+<rect class="x ha0" x="126" y="380" width="70" height="44" rx="8" fill="#74C0FC" stroke="#9AA5B1" stroke-width="2"/>
+<rect class="x ha1" x="202" y="380" width="70" height="44" rx="8" fill="#74C0FC" stroke="#9AA5B1" stroke-width="2"/>
+<rect class="x ha2" x="278" y="380" width="70" height="44" rx="8" fill="#74C0FC" stroke="#9AA5B1" stroke-width="2"/>
+<text x="161" y="408" text-anchor="middle" font-size="17" font-weight="700" fill="#1F2933">0</text>
+<text x="161" y="444" text-anchor="middle" font-size="14" fill="#9AA5B1">s</text>
+<text class="x av10" x="237" y="408" text-anchor="middle" font-size="17" font-weight="700" fill="#1F2933">∞</text>
+<text class="x av11" x="237" y="408" text-anchor="middle" font-size="17" font-weight="700" fill="#1F2933">2</text>
+<text x="237" y="444" text-anchor="middle" font-size="14" fill="#9AA5B1">u</text>
+<text class="x av20" x="313" y="408" text-anchor="middle" font-size="17" font-weight="700" fill="#1F2933">∞</text>
+<text class="x av21" x="313" y="408" text-anchor="middle" font-size="17" font-weight="700" fill="#1F2933">12</text>
+<text class="x av22" x="313" y="408" text-anchor="middle" font-size="17" font-weight="700" fill="#1F2933">7</text>
+<text x="313" y="444" text-anchor="middle" font-size="14" fill="#9AA5B1">v</text>
+</svg>
