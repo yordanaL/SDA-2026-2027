@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="370" viewBox="0 0 700 370">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;}
+</style>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></marker>
+<marker id="arred" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F03E3E"/></marker>
+</defs>
+<path d="M625,193 Q355,457 85,193" fill="none" stroke="#F03E3E" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arred)"/>
+<g stroke="#1F2933" stroke-width="3" fill="none" stroke-linecap="round">
+<line x1="111.7" y1="151.3" x2="243.3" y2="83.7" marker-end="url(#ar)"/>
+<line x1="111.7" y1="178.7" x2="243.3" y2="246.3" marker-end="url(#ar)"/>
+<line x1="300" y1="70" x2="425" y2="70" marker-end="url(#ar)"/>
+<line x1="290.9" y1="91.5" x2="434.1" y2="238.5" marker-end="url(#ar)"/>
+<line x1="300" y1="260" x2="425" y2="260" marker-end="url(#ar)"/>
+<line x1="481.2" y1="84.6" x2="598.8" y2="150.4" marker-end="url(#ar)"/>
+<line x1="481.2" y1="245.4" x2="598.8" y2="179.6" marker-end="url(#ar)"/>
+</g>
+<text x="170" y="102" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">2</text>
+<text x="170" y="233" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">1</text>
+<text x="362" y="55" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">3</text>
+<text x="385" y="165" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">2</text>
+<text x="362" y="285" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">4</text>
+<text x="538" y="103" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">1</text>
+<text x="538" y="237" text-anchor="middle" font-size="16" font-weight="700" fill="#495057">2</text>
+<circle cx="85" cy="165" r="28" fill="#4C8BF5"/><text x="85" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">s</text>
+<circle cx="270" cy="70" r="28" fill="#4C8BF5"/><text x="270" y="77" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">a</text>
+<circle cx="270" cy="260" r="28" fill="#4C8BF5"/><text x="270" y="267" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">b</text>
+<circle cx="455" cy="70" r="28" fill="#4C8BF5"/><text x="455" y="77" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">c</text>
+<circle cx="455" cy="260" r="28" fill="#4C8BF5"/><text x="455" y="267" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">d</text>
+<circle cx="625" cy="165" r="28" fill="#4C8BF5"/><text x="625" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">t</text>
+<circle cx="355" cy="325" r="16" fill="#FFFFFF"/>
+<line x1="345" y1="315" x2="365" y2="335" stroke="#F03E3E" stroke-width="5" stroke-linecap="round"/>
+<line x1="365" y1="315" x2="345" y2="335" stroke="#F03E3E" stroke-width="5" stroke-linecap="round"/>
+</svg>
